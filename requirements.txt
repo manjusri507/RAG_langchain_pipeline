@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchainhub
+langchain-openai
+chromadb
+tiktoken
+openai
